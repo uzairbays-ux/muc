@@ -1,6 +1,18 @@
 {%- render 'kj-sale-styles' -%}
+{%- liquid
+  assign kjs_live = true
+  if section.settings.timer_end != blank
+    assign kjs_end_ts = section.settings.timer_end | date: '%s' | plus: 0
+    assign kjs_now_ts = 'now' | date: '%s' | plus: 0
+    if kjs_end_ts > 0 and kjs_now_ts > kjs_end_ts
+      assign kjs_live = false
+    endif
+  endif
+  assign kjs_tier_lines = section.settings.tiers | newline_to_br | split: '<br />'
+-%}
+{%- if kjs_live -%}
 <div class="kjs kjs--{{ section.settings.section_width }}" style="--kjs-purple: {{ section.settings.purple }}; --kjs-lime: {{ section.settings.lime }}; --kjs-dark: {{ section.settings.dark }}; --kjs-red: {{ section.settings.red }}; padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;">
-        <div class="kjs-rewards" >
+        <div class="kjs-rewards" data-kjs-expire style="--kjs-tier-cols: {{ kjs_tier_lines.size | at_most: 3 | at_least: 1 }};">
           <div class="kjs-rewards__head">
             <span>{{ section.settings.line1 | escape }}</span>
             <span class="kjs-rewards__lime kjs-letters" aria-label="{{ section.settings.line2 | escape }}">
@@ -16,6 +28,19 @@
                 </span>{% unless forloop.last %} {% endunless %}
               {%- endfor -%}
             </span>
+            {%- if section.settings.note != blank -%}<span class="kjs-rewards__note">{{ section.settings.note | escape }}</span>{%- endif -%}
+            {%- if section.settings.timer_end != blank -%}
+              <span class="kjs-hero__timer kjs-rewards__timer" data-kjs-timer="{{ section.settings.timer_end | escape }}" data-label-end="{{ section.settings.timer_label | escape }}" hidden>
+                <span class="kjs-hero__timer-label" data-kjs-t="label">{{ section.settings.timer_label | escape }}</span>
+                <span class="kjs-hero__timer-units">
+                  <span class="kjs-hero__timer-unit"><b data-kjs-t="h">00</b><small>HRS</small></span>
+                  <span class="kjs-hero__timer-sep">:</span>
+                  <span class="kjs-hero__timer-unit"><b data-kjs-t="m">00</b><small>MIN</small></span>
+                  <span class="kjs-hero__timer-sep">:</span>
+                  <span class="kjs-hero__timer-unit"><b data-kjs-t="s">00</b><small>SEC</small></span>
+                </span>
+              </span>
+            {%- endif -%}
           </div>
           <div class="kjs-rewards__tiers">
             {%- assign tiers = section.settings.tiers | newline_to_br | split: '<br />' -%}
@@ -24,6 +49,7 @@
               {%- if parts.size < 2 -%}{%- continue -%}{%- endif -%}
               {%- assign bonus = parts[3] | strip -%}
               {%- assign code = bonus | split: ' ' | last -%}
+              {%- if parts.size > 4 -%}{%- assign code = parts[4] | strip -%}{%- endif -%}
               {%- if bonus != blank -%}<button type="button" class="kjs-tier kjs-copy" data-kjs-copy="{{ code | escape }}" aria-label="Copy code {{ code | escape }}">{%- else -%}<div class="kjs-tier">{%- endif -%}
                 <span class="kjs-tier__name">{{ parts[0] | strip | escape }}</span>
                 <span class="kjs-tier__shop">{{ parts[1] | strip | escape }}</span>
@@ -43,6 +69,7 @@
 
       
 </div>
+{%- endif -%}
 
 {% schema %}
 {
@@ -52,7 +79,10 @@
   "settings": [
     { "type": "text", "id": "line1", "label": "Line 1", "default": "BIGGER BAG" },
     { "type": "text", "id": "line2", "label": "Line 2 (lime)", "default": "BIGGER REWARDS" },
-    { "type": "textarea", "id": "tiers", "label": "Tiers, one per line: Name | Shop line | Reward | Bonus" },
+    { "type": "textarea", "id": "tiers", "label": "Tiers, one per line", "info": "Name | Shop line | Reward | Bonus | Code. The fifth part is the exact code that gets copied. Leave it out and the last word of Bonus is copied." },
+    { "type": "text", "id": "note", "label": "Small note under the heading" },
+    { "type": "text", "id": "timer_end", "label": "Ends at, ISO date in Pakistan time", "info": "Example 2026-11-30T22:00:00+05:00. Shows a countdown and hides the whole section after this time. Clear for no timer." },
+    { "type": "text", "id": "timer_label", "label": "Countdown label", "default": "ENDS IN" },
     { "type": "select", "id": "section_width", "label": "Width", "default": "full-width", "options": [ { "value": "full-width", "label": "Full width" }, { "value": "page-width", "label": "Page width" } ] },
     { "type": "range", "id": "padding_top", "label": "Top spacing", "min": 0, "max": 80, "step": 4, "unit": "px", "default": 16 },
     { "type": "range", "id": "padding_bottom", "label": "Bottom spacing", "min": 0, "max": 80, "step": 4, "unit": "px", "default": 16 },

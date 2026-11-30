@@ -1,0 +1,60 @@
+{%- comment -%}
+  Voucher box for the product page, shown only on the brands below and only
+  until the end time. Tap a code to copy it. Edit the four assigns to reuse it.
+  Codes: one per line as  Reward | Minimum | Code
+{%- endcomment -%}
+{%- liquid
+  assign vp = product | default: closest.product
+  assign vp_brands = 'st london|kryolan|janssen|just for men|framesi|gosh' | split: '|'
+  assign vp_end = '2026-11-30T22:00:00+05:00'
+  assign vp_title = 'PINK PARTY VOUCHERS'
+  assign vp_fine = 'One voucher per order. Valid until 10 PM tonight.'
+  capture vp_codes
+    echo 'Rs. 1,000 off | Shop Rs. 7,999+ | Pink Party1000'
+    echo '~'
+    echo 'Rs. 2,000 off | Shop Rs. 13,999+ | Pink Party2000'
+  endcapture
+  assign vp_lines = vp_codes | split: '~'
+  assign vp_vendor = vp.vendor | downcase | strip
+  assign vp_show = false
+  if vp_brands contains vp_vendor
+    assign vp_show = true
+  endif
+  assign vp_end_ts = vp_end | date: '%s' | plus: 0
+  assign vp_now_ts = 'now' | date: '%s' | plus: 0
+  if vp_now_ts > vp_end_ts
+    assign vp_show = false
+  endif
+-%}
+{%- if vp_show -%}
+  {%- render 'kj-sale-styles' -%}
+  <div class="kjs-voucher" data-kjs-expire style="--kjs-purple: #ff5fa2; --kjs-lime: #ffd6e7; --kjs-dark: #1e1e1e;">
+    <div class="kjs-voucher__top">
+      <span class="kjs-voucher__title">{{ vp_title }}</span>
+      <span class="kjs-hero__timer kjs-voucher__timer" data-kjs-timer="{{ vp_end }}" data-label-end="ENDS IN" hidden>
+        <span class="kjs-hero__timer-label" data-kjs-t="label">ENDS IN</span>
+        <span class="kjs-hero__timer-units">
+          <span class="kjs-hero__timer-unit"><b data-kjs-t="h">00</b><small>HRS</small></span>
+          <span class="kjs-hero__timer-sep">:</span>
+          <span class="kjs-hero__timer-unit"><b data-kjs-t="m">00</b><small>MIN</small></span>
+          <span class="kjs-hero__timer-sep">:</span>
+          <span class="kjs-hero__timer-unit"><b data-kjs-t="s">00</b><small>SEC</small></span>
+        </span>
+      </span>
+    </div>
+    <div class="kjs-voucher__codes">
+      {%- for line in vp_lines -%}
+        {%- assign f = line | split: '|' -%}
+        {%- assign vc = f[2] | strip -%}
+        <button type="button" class="kjs-voucher__code kjs-copy" data-kjs-copy="{{ vc | escape }}" aria-label="Copy code {{ vc | escape }}">
+          <span class="kjs-voucher__off">{{ f[0] | strip | escape }}</span>
+          <span class="kjs-voucher__min">{{ f[1] | strip | escape }}</span>
+          <span class="kjs-voucher__c">{{ vc | escape }}</span>
+          <span class="kjs-voucher__tap">Tap to copy</span>
+          <span class="kjs-copy__done" aria-hidden="true"><span class="kjs-copy__done-t">Code copied!</span><span class="kjs-copy__done-c">{{ vc | escape }}</span></span>
+        </button>
+      {%- endfor -%}
+    </div>
+    <p class="kjs-voucher__fine">{{ vp_fine }}</p>
+  </div>
+{%- endif -%}

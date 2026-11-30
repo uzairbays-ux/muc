@@ -64,6 +64,31 @@
   .kjs-rewards { display: flex; flex-wrap: wrap; align-items: center; gap: 24px 40px; padding: clamp(24px, 4vw, 40px); border-radius: 16px; background: var(--kjs-dark); color: #fff; }
   .kjs-rewards__head { flex: 1 1 280px; display: flex; flex-direction: column; gap: 4px; font-size: clamp(36px, 4vw, 56px); font-weight: 900; line-height: 0.95; }
   .kjs-rewards__lime { color: var(--kjs-lime); }
+  [data-kjs-expire][hidden] { display: none !important; }
+  .kjs-rewards__note { font-size: 13px; font-weight: 600; line-height: 1.35; letter-spacing: 0; color: #ddd; margin-top: 8px; }
+  .kjs-rewards__timer.kjs-hero__timer { margin-top: 10px; }
+  .kjs-rewards .kjs-hero__timer-label { color: #fff; }
+  .kjs-rewards .kjs-hero__timer-unit { background: var(--kjs-lime); color: var(--kjs-dark); }
+  .kjs-rewards .kjs-hero__timer-unit small { color: var(--kjs-dark); }
+  .kjs-rewards .kjs-hero__timer-sep { color: var(--kjs-lime); }
+  .kjs-voucher { display: flex; flex-direction: column; gap: 8px; margin: 10px 0 4px; padding: 12px; border-radius: 12px; background: #1e1e1e; color: #fff; }
+  .kjs-voucher__top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px 10px; }
+  .kjs-voucher__title { font-size: 14px; font-weight: 900; letter-spacing: 0.02em; color: var(--kjs-lime); }
+  .kjs-voucher__timer.kjs-hero__timer { margin-top: 0; gap: 4px 8px; }
+  .kjs-voucher .kjs-hero__timer-label { color: #fff; font-size: 10px; }
+  .kjs-voucher .kjs-hero__timer-units { gap: 3px; }
+  .kjs-voucher .kjs-hero__timer-unit { min-width: 34px; padding: 3px 4px; border-radius: 6px; background: var(--kjs-lime); color: var(--kjs-dark); }
+  .kjs-voucher .kjs-hero__timer-unit b { font-size: 14px; }
+  .kjs-voucher .kjs-hero__timer-unit small { font-size: 7px; color: var(--kjs-dark); margin-top: 2px; }
+  .kjs-voucher .kjs-hero__timer-sep { font-size: 12px; color: var(--kjs-lime); }
+  .kjs-voucher__codes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .kjs-voucher__code { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 9px 6px; border: 1.5px dashed var(--kjs-purple); border-radius: 10px; background: #2a2a2a; color: #fff; text-align: center; }
+  .kjs-voucher__off { font-size: 15px; font-weight: 900; color: var(--kjs-lime); }
+  .kjs-voucher__min { font-size: 11px; color: #ddd; }
+  .kjs-voucher__c { font-size: 12px; font-weight: 800; letter-spacing: 0.03em; }
+  .kjs-voucher__tap { font-size: 9px; text-transform: uppercase; letter-spacing: 0.06em; color: #aaa; }
+  .kjs-voucher .kjs-copy__done-t { font-size: 14px; } .kjs-voucher .kjs-copy__done-c { font-size: 11px; }
+  .kjs-voucher__fine { margin: 0; font-size: 11px; line-height: 1.35; color: #ccc; }
   .kjs-letters__word { display: inline-block; white-space: nowrap; }
   .kjs-letters__ch { display: inline-block; animation: kjs-letter 2.4s cubic-bezier(.3,1.4,.4,1) both infinite; animation-delay: calc(var(--i, 0) * 70ms); }
   @keyframes kjs-letter { 0% { opacity: 0; transform: translateY(.6em) rotate(-8deg) scale(.6); } 18% { opacity: 1; transform: translateY(-.08em) rotate(2deg) scale(1.08); } 28%, 100% { opacity: 1; transform: none; } }
@@ -180,7 +205,9 @@
     .kjs-hero__left, .kjs-hero__right { flex: 1 1 100%; min-width: 0; }
     .kjs-rewards { padding: 16px 12px; gap: 12px; }
     .kjs-rewards__head { flex: 1 1 100%; flex-direction: row; flex-wrap: wrap; gap: 0 8px; font-size: 22px; justify-content: center; text-align: center; }
-    .kjs-rewards__tiers { flex: 1 1 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .kjs-rewards__tiers { flex: 1 1 100%; grid-template-columns: repeat(var(--kjs-tier-cols, 3), minmax(0, 1fr)); gap: 8px; }
+    .kjs-rewards__note { flex: 1 1 100%; font-size: 11px; margin-top: 4px; }
+    .kjs-rewards__timer.kjs-hero__timer { flex: 1 1 100%; justify-content: center; margin-top: 6px; }
     .kjs-tier { padding: 10px 6px; gap: 5px; border-radius: 10px; }
     .kjs-tier__name { font-size: 14px; }
     .kjs-tier__shop { font-size: 9px; padding: 3px 7px; white-space: nowrap; }
@@ -312,7 +339,7 @@
       const now = Date.now();
       const preStart = !isNaN(start) && now < start;
       const left = (preStart ? start : end) - now;
-      if (left <= 0) { el.hidden = true; clearInterval(iv); return; }
+      if (left <= 0) { el.hidden = true; clearInterval(iv); if (!preStart) { const box = el.closest('[data-kjs-expire]'); if (box) box.hidden = true; } return; }
       if (label) label.textContent = el.getAttribute(preStart ? 'data-label-start' : 'data-label-end') || '';
       el.hidden = false;
       const secs = Math.floor(left / 1000);

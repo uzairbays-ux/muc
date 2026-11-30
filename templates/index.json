@@ -148,16 +148,18 @@
     },
     "kj_sale_rewards": {
       "type": "kj-sale-rewards",
-      "disabled": true,
       "settings": {
-        "line1": "BIGGER BAG",
-        "line2": "BIGGER REWARDS",
-        "tiers": "Tier 1 | SHOP RS. 7,999+ | Rs. 500 off | Code 11.11SALE500\nTier 2 | SHOP RS. 9,999+ | Rs. 1,000 off | Code 11.11SALE1000\nTier 3 | SHOP RS. 14,999+ | Rs. 2,000 off | Code 11.11SALE2000",
+        "line1": "PINK PARTY",
+        "line2": "VOUCHERS",
+        "tiers": "Voucher 1 | SHOP RS. 7,999+ | Rs. 1,000 off | Code Pink Party1000 | Pink Party1000\nVoucher 2 | SHOP RS. 13,999+ | Rs. 2,000 off | Code Pink Party2000 | Pink Party2000",
+        "note": "Valid on ST London, Janssen, Kryolan, GOSH and Framesi only. Until 10 PM tonight.",
+        "timer_end": "2026-11-30T22:00:00+05:00",
+        "timer_label": "ENDS IN",
         "section_width": "full-width",
         "padding_top": 8,
         "padding_bottom": 8,
-        "purple": "#a98bcb",
-        "lime": "#d9f25b",
+        "purple": "#ff5fa2",
+        "lime": "#ffd6e7",
         "dark": "#1e1e1e",
         "red": "#d32f2f"
       }
