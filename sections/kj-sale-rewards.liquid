@@ -8,6 +8,20 @@
       assign kjs_live = false
     endif
   endif
+  if section.settings.only_collections != blank
+    assign kjs_live_coll = false
+    assign kjs_keys = section.settings.only_collections | downcase | split: ','
+    for k in kjs_keys
+      assign kk = k | strip
+      if kk != blank and collection.handle contains kk
+        assign kjs_live_coll = true
+        break
+      endif
+    endfor
+    unless kjs_live_coll
+      assign kjs_live = false
+    endunless
+  endif
   assign kjs_tier_lines = section.settings.tiers | newline_to_br | split: '<br />'
 -%}
 {%- if kjs_live -%}
@@ -81,6 +95,7 @@
     { "type": "text", "id": "line2", "label": "Line 2 (lime)", "default": "BIGGER REWARDS" },
     { "type": "textarea", "id": "tiers", "label": "Tiers, one per line", "info": "Name | Shop line | Reward | Bonus | Code. The fifth part is the exact code that gets copied. Leave it out and the last word of Bonus is copied." },
     { "type": "text", "id": "note", "label": "Small note under the heading" },
+    { "type": "text", "id": "only_collections", "label": "Collection pages only: show where the address contains", "info": "Comma separated words from the collection address, for example st-london, kryolan. Leave empty to show everywhere." },
     { "type": "text", "id": "timer_end", "label": "Ends at, ISO date in Pakistan time", "info": "Example 2026-11-30T22:00:00+05:00. Shows a countdown and hides the whole section after this time. Clear for no timer." },
     { "type": "text", "id": "timer_label", "label": "Countdown label", "default": "ENDS IN" },
     { "type": "select", "id": "section_width", "label": "Width", "default": "full-width", "options": [ { "value": "full-width", "label": "Full width" }, { "value": "page-width", "label": "Page width" } ] },
