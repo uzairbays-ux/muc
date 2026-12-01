@@ -407,6 +407,7 @@
       "blocks": {
         "card_nwaVMj": {
           "type": "card",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Fara-london_jpg.jpg",
             "link": "shopify://collections/fara",
@@ -415,7 +416,7 @@
         },
         "card_Rqd7UJ": {
           "type": "card",
-          "name": "ST London",
+          "name": "Swiss Miss",
           "settings": {
             "image": "shopify://shop_images/SM_500x500_f1842576-15ad-4f77-9ce6-0b3139fb4f70.jpg",
             "link": "shopify://collections/swiss-miss",
@@ -426,7 +427,7 @@
           "type": "card",
           "name": "Vaseline",
           "settings": {
-            "image": "shopify://shop_images/Vaseline_4e9ffdb3-de5f-4e33-a47b-0d46ee6b4bc6.jpg",
+            "image": "shopify://shop_images/vaseline-1254x1254.webp",
             "link": "shopify://collections/vaseline",
             "open_new_tab": false
           }
@@ -435,7 +436,7 @@
           "type": "card",
           "name": "L.A. Girl",
           "settings": {
-            "image": "shopify://shop_images/La-Girl_abc9e8c2-0af1-49b8-bad2-7ad21d0ee431.jpg",
+            "image": "shopify://shop_images/la-girl-1254x1254_d7d2708b-f6cc-4ffd-b861-be674b7327e6.webp",
             "link": "shopify://collections/l-a-girl",
             "open_new_tab": false
           }
