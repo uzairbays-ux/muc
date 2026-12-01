@@ -2021,8 +2021,8 @@
         "banner_nrAdDN": {
           "type": "banner",
           "settings": {
-            "desktop_image": "shopify://shop_images/Korean-Brand-Main-Banner-2746-x-572_30b220a7-aa38-448c-bcea-290817014f6d.jpg",
-            "mobile_image": "shopify://shop_images/Korean-Brand-Main-Banner_6fde7b01-75b0-4780-9571-f50a1ceda060.jpg",
+            "desktop_image": "shopify://shop_images/korean-brand-main-banner-desktop-2746x572_29667d7c-9f95-4871-816c-57d0bd67b6cd.webp",
+            "mobile_image": "shopify://shop_images/korean-brand-main-banner-600x300_b9de48b3-d777-48c6-81f0-7f7357f4d2e4.webp",
             "link": "shopify://pages/korean-brand-k-beauty",
             "open_new_tab": false
           }
@@ -2560,8 +2560,8 @@
         "banner_Kt9k6X": {
           "type": "banner",
           "settings": {
-            "desktop_image": "shopify://shop_images/Chinese-Beauty-Main-Banner-2746-x-572_1c4c81f6-688e-4b04-9683-40e2bdd03e55.jpg",
-            "mobile_image": "shopify://shop_images/Chinese-Beauty-Main-Banner_ec47bbe2-64dd-420b-984a-d97a5e11eb68.jpg",
+            "desktop_image": "shopify://shop_images/chinesse-banner-desktop-2746x572_849ca2d2-4a73-4df9-b04a-665328b68668.webp",
+            "mobile_image": "shopify://shop_images/chinesse-banner-1774x887_821387e1-36dc-4a5c-aae6-78a28e93f21d.webp",
             "link": "shopify://collections/chinese-brands",
             "open_new_tab": false
           }
