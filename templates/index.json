@@ -238,7 +238,7 @@
           "type": "card",
           "name": "ST London",
           "settings": {
-            "image": "shopify://shop_images/ST-London_a5ef47cb-f2e2-4057-b495-4c0cae5ca37f.jpg",
+            "image": "shopify://shop_images/st-london-500x500_cea056a9-adf6-40ae-ab02-17a02d69276b.webp",
             "link": "shopify://collections/st-london",
             "open_new_tab": false
           }
@@ -267,13 +267,14 @@
           "type": "card",
           "name": "Maybelline",
           "settings": {
-            "image": "shopify://shop_images/maybelline.jpg_3.jpg",
+            "image": "shopify://shop_images/maybelline-750x750.webp",
             "link": "shopify://collections/maybelline",
             "open_new_tab": false
           }
         },
         "card_PkwqQh": {
           "type": "card",
+          "name": "Framesi",
           "settings": {
             "image": "shopify://shop_images/Framesi_7d151446-b7ba-4a8c-9468-fbc568722e7f.jpg",
             "link": "shopify://collections/framesi",
