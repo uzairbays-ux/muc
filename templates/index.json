@@ -1093,7 +1093,7 @@
           "type": "card",
           "name": "Lamel",
           "settings": {
-            "image": "shopify://shop_images/Lamel_58015aac-5a66-4545-930f-b6a2d8c48526.jpg",
+            "image": "shopify://shop_images/lamel-500x500_1327c183-fb15-4d52-b8a5-c0325ebcc22e.webp",
             "link": "shopify://collections/lamel",
             "open_new_tab": false
           }
@@ -1102,7 +1102,7 @@
           "type": "card",
           "name": "L'Oréal Paris",
           "settings": {
-            "image": "shopify://shop_images/Loreal_9d748180-6a66-4ac7-ae11-1559028790c5.jpg",
+            "image": "shopify://shop_images/loreal-500x500_2063f1b1-7a73-4df4-a405-4c83e00197f0.webp",
             "link": "shopify://collections/loreal-paris",
             "open_new_tab": false
           }
@@ -1111,13 +1111,14 @@
           "type": "card",
           "name": "GOSH",
           "settings": {
-            "image": "shopify://shop_images/Gosh_7cdabb2b-1939-4c63-b08b-82e3a279b3b6.jpg",
+            "image": "shopify://shop_images/gosh-500x500_00f161b7-4b55-4b6c-9914-81361d6edbea.webp",
             "link": "shopify://collections/gosh",
             "open_new_tab": false
           }
         },
         "card_f69XGn": {
           "type": "card",
+          "name": "Bourjois",
           "settings": {
             "image": "shopify://shop_images/Bourjois_1000_x_1000_copy.jpg",
             "link": "shopify://collections/bourjois",
@@ -1128,7 +1129,7 @@
           "type": "card",
           "name": "Bleuface",
           "settings": {
-            "image": "shopify://shop_images/Blueface.jpg",
+            "image": "shopify://shop_images/bleuface-1254x1254_10648936-d603-42d6-ac05-c794cb4e53af.webp",
             "link": "shopify://collections/bleuface",
             "open_new_tab": false
           }
@@ -1137,8 +1138,17 @@
           "type": "card",
           "name": "OneSkin",
           "settings": {
-            "image": "shopify://shop_images/One-Skin_jpg_f2762f8a-694e-45bc-8a6d-af87b4254662.jpg",
+            "image": "shopify://shop_images/oneskin-500x500_0b654b34-2304-4d80-9196-b61289844da8.webp",
             "link": "shopify://collections/oneskin",
+            "open_new_tab": false
+          }
+        },
+        "card_c49pAk": {
+          "type": "card",
+          "name": "Bath & Body",
+          "settings": {
+            "image": "shopify://shop_images/bandbw-500x500_3adb5c06-2bc4-4822-80b5-279f6f51aeeb.webp",
+            "link": "shopify://collections/bath-body-works",
             "open_new_tab": false
           }
         },
@@ -1148,15 +1158,6 @@
           "settings": {
             "image": "shopify://shop_images/redrem.webp",
             "link": "shopify://collections/oneskin",
-            "open_new_tab": false
-          }
-        },
-        "card_c49pAk": {
-          "type": "card",
-          "name": "Bath & Body",
-          "settings": {
-            "image": "shopify://shop_images/Bath-_-Body_d2f072fb-2d29-445e-8a00-ff230e96cbd9.jpg",
-            "link": "shopify://collections/bath-body-works",
             "open_new_tab": false
           }
         }
@@ -1172,8 +1173,8 @@
         "card_f69XGn",
         "card_AHQBXy",
         "card_dnezUz",
-        "card_XXe7yi",
-        "card_c49pAk"
+        "card_c49pAk",
+        "card_XXe7yi"
       ],
       "name": "Card grid",
       "settings": {
