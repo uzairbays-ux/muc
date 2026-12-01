@@ -290,11 +290,7 @@
                     "margin_top": 0,
                     "margin_bottom": 0,
                     "width": "100%",
-                    "shop_disabled": false,
-                    "extension_origin": "",
-                    "adapter_slug": "merchant_makeupcity",
-                    "additional_params": "",
-                    "first_order_discount": ""
+                    "extension_origin": ""
                   }
                 },
                 "custom_liquid_7MEE6g": {

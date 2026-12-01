@@ -153,6 +153,7 @@
         "line2": "VOUCHERS",
         "tiers": "Voucher 1 | SHOP RS. 7,999+ | Rs. 1,000 off | Code Pink Party1000 | Pink Party1000\nVoucher 2 | SHOP RS. 13,999+ | Rs. 2,000 off | Code Pink Party2000 | Pink Party2000",
         "note": "Valid on ST London, Janssen, Kryolan, GOSH and Framesi only. Until 10 PM tonight.",
+        "only_collections": "",
         "timer_end": "2026-11-30T22:00:00+05:00",
         "timer_label": "ENDS IN",
         "section_width": "full-width",
@@ -216,6 +217,7 @@
         "slide_zV38Yx",
         "slide_WR6nXe"
       ],
+      "disabled": true,
       "name": "Featured banner",
       "settings": {
         "autoplay": true,
