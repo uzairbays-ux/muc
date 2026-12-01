@@ -961,7 +961,7 @@
           "type": "card",
           "name": "Luscious Cosmetics",
           "settings": {
-            "image": "shopify://shop_images/luscious_163392e8-6093-45ed-baa7-d8197e5a6c1e.jpg",
+            "image": "shopify://shop_images/luscious-500x500_8cec5566-89b2-49ae-94c5-484df6c85099.webp",
             "link": "shopify://collections/luscious-cosmetics",
             "open_new_tab": false
           }
@@ -970,7 +970,7 @@
           "type": "card",
           "name": "Luxe Basics",
           "settings": {
-            "image": "shopify://shop_images/Luxe-Basics_7c4ff2ea-56f7-4b3d-8f7f-cc5688a4811f.jpg",
+            "image": "shopify://shop_images/luxe-basics-1254x1254_da2afd2c-97e7-4307-99b6-20e859739dc2.webp",
             "link": "shopify://collections/luxe-basics",
             "open_new_tab": false
           }
@@ -979,7 +979,7 @@
           "type": "card",
           "name": "Estelin",
           "settings": {
-            "image": "shopify://shop_images/Estelin_47fcb455-e5af-440a-a4a5-74667ee41d77.jpg",
+            "image": "shopify://shop_images/estelin-500x500_0113cd59-c07d-4039-91b5-2456248e1599.webp",
             "link": "shopify://collections/estelin",
             "open_new_tab": false
           }
