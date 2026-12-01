@@ -276,7 +276,7 @@
           "type": "card",
           "name": "Framesi",
           "settings": {
-            "image": "shopify://shop_images/Framesi_7d151446-b7ba-4a8c-9468-fbc568722e7f.jpg",
+            "image": "shopify://shop_images/framesi-500x500.webp",
             "link": "shopify://collections/framesi",
             "open_new_tab": false
           }
@@ -285,7 +285,7 @@
           "type": "card",
           "name": "CeraVe",
           "settings": {
-            "image": "shopify://shop_images/Cerave_4894374e-2909-48ef-bd08-b9422f25f658.jpg",
+            "image": "shopify://shop_images/cerave-1254x1254.webp",
             "link": "shopify://collections/cerave-official",
             "open_new_tab": false
           }
@@ -303,7 +303,7 @@
           "type": "card",
           "name": "Revolution",
           "settings": {
-            "image": "shopify://shop_images/Revolution_f2e08636-7dd2-489a-8e34-519477afd56d.jpg",
+            "image": "shopify://shop_images/revolution-750x750.webp",
             "link": "shopify://collections/revolution",
             "open_new_tab": false
           }
@@ -312,7 +312,7 @@
           "type": "card",
           "name": "ELF",
           "settings": {
-            "image": "shopify://shop_images/elf_ab135e49-c2ae-437e-8a60-93f8bb9b12be.jpg",
+            "image": "shopify://shop_images/elf-750x750.webp",
             "link": "shopify://collections/elf",
             "open_new_tab": false
           }
@@ -321,7 +321,7 @@
           "type": "card",
           "name": "Ordinary",
           "settings": {
-            "image": "shopify://shop_images/The-Ordinary_f0a22bf3-8aaf-4077-a8f3-bfad685fc1df.jpg",
+            "image": "shopify://shop_images/the-ordinary-750x750.webp",
             "link": "shopify://collections/to",
             "open_new_tab": false
           }
