@@ -934,7 +934,7 @@
           "type": "card",
           "name": "Kryolan",
           "settings": {
-            "image": "shopify://shop_images/Kryolan_26e81994-0e00-4661-8ed5-154b22008e11.jpg",
+            "image": "shopify://shop_images/kryolan-500x500_aefd10b2-354d-4721-be03-0e7f43babe57.webp",
             "link": "shopify://collections/kryolan",
             "open_new_tab": false
           }
@@ -943,13 +943,14 @@
           "type": "card",
           "name": "Framesi",
           "settings": {
-            "image": "shopify://shop_images/Framesi_aa27ea95-0f5b-4231-a551-16a87eb5a1e8.jpg",
+            "image": "shopify://shop_images/framesi-500x500_20ecaeb3-51e7-4ea5-b1ed-b982f1d00b9f.webp",
             "link": "shopify://collections/framesi",
             "open_new_tab": false
           }
         },
         "card_6JeAei": {
           "type": "card",
+          "name": "Rimmel London",
           "settings": {
             "image": "shopify://shop_images/rimmel_copy.jpg",
             "link": "shopify://collections/rimmel-london",
