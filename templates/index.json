@@ -445,7 +445,7 @@
           "type": "card",
           "name": "PinkFlash",
           "settings": {
-            "image": "shopify://shop_images/Pink-Flash.jpg",
+            "image": "shopify://shop_images/pink-flash-1254x1254_88a4fe18-a499-4e3a-b6a7-4a34c74c5c1f.webp",
             "link": "shopify://collections/pinkflash",
             "open_new_tab": false
           }
@@ -454,7 +454,7 @@
           "type": "card",
           "name": "Philips",
           "settings": {
-            "image": "shopify://shop_images/Philips_8a2da5ad-f6ad-4472-b41e-7f9cbdcf84d3.jpg",
+            "image": "shopify://shop_images/philips-1254x1254_2dd3fff7-04dd-4444-be1f-cf22682dc207.webp",
             "link": "shopify://collections/philips",
             "open_new_tab": false
           }
@@ -463,7 +463,7 @@
           "type": "card",
           "name": "Rederm",
           "settings": {
-            "image": "shopify://shop_images/Makeup_City_Banner_1080x1080_px.webp",
+            "image": "shopify://shop_images/redurm-1254x1254_2b959e21-9987-4636-8608-16832ae8d927.webp",
             "link": "shopify://collections/rederm",
             "open_new_tab": false
           }
@@ -482,7 +482,7 @@
           "type": "card",
           "name": "CeraVe",
           "settings": {
-            "image": "shopify://shop_images/Cerave_cbacfd63-fb5b-4c73-a12a-dbe47cfda3b0.jpg",
+            "image": "shopify://shop_images/cerave-1254x1254.webp",
             "link": "shopify://collections/cerave-official",
             "open_new_tab": false
           }
@@ -491,7 +491,7 @@
           "type": "card",
           "name": "La Roche Posay",
           "settings": {
-            "image": "shopify://shop_images/la-roche-posay_9c924105-ba5f-4b90-abf4-49727d134f71.jpg",
+            "image": "shopify://shop_images/la-roche-posay-1254x1254_276a55eb-798e-4e9e-a3df-8a31567b24a4.webp",
             "link": "shopify://collections/la-roche-posay",
             "open_new_tab": false
           }
@@ -500,7 +500,7 @@
           "type": "card",
           "name": "FreshLabs",
           "settings": {
-            "image": "shopify://shop_images/Fresh-Labs.jpg",
+            "image": "shopify://shop_images/freshlabs-1563x1563_16e963b8-83aa-4f5c-83b8-12d4bc3986cb.webp",
             "link": "shopify://collections/freshlabs",
             "open_new_tab": false
           }
@@ -509,7 +509,7 @@
           "type": "card",
           "name": "Bioaqua",
           "settings": {
-            "image": "shopify://shop_images/Bioaqua_cbb1d128-834e-424c-9593-73f1e06b866c.jpg",
+            "image": "shopify://shop_images/bioaqua-750x750_43f312e0-1b47-4deb-a0ee-7114e594094c.webp",
             "link": "shopify://collections/bioaqua",
             "open_new_tab": false
           }
