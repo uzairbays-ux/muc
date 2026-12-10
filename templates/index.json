@@ -171,8 +171,8 @@
         "slide_4mM8cj": {
           "type": "slide",
           "settings": {
-            "desktop_image": "shopify://shop_images/Main-Banner-1920-x-750_496d5d5c-5d01-4402-99c3-2bdf35761593.jpg",
-            "mobile_image": "shopify://shop_images/Main-Banner-1920-x-750_82468f80-2642-450e-99b2-da0f56e6a2fd.jpg",
+            "desktop_image": "shopify://shop_images/sale-main-banner-1920x750.webp",
+            "mobile_image": "shopify://shop_images/sale-main-banner-1920x750.webp",
             "link": "shopify://collections/sale",
             "open_new_tab": false,
             "alt": ""
@@ -238,7 +238,7 @@
           "type": "card",
           "name": "ST London",
           "settings": {
-            "image": "shopify://shop_images/st-london-500x500_cea056a9-adf6-40ae-ab02-17a02d69276b.webp",
+            "image": "shopify://shop_images/sale-st-london-750x750.webp",
             "link": "shopify://collections/st-london",
             "open_new_tab": false
           }
@@ -267,7 +267,7 @@
           "type": "card",
           "name": "Maybelline",
           "settings": {
-            "image": "shopify://shop_images/maybelline-750x750.webp",
+            "image": "shopify://shop_images/sale-maybelline-750x750.webp",
             "link": "shopify://collections/maybelline",
             "open_new_tab": false
           }
@@ -276,7 +276,7 @@
           "type": "card",
           "name": "Framesi",
           "settings": {
-            "image": "shopify://shop_images/framesi-500x500.webp",
+            "image": "shopify://shop_images/sale-framesi-500x500.webp",
             "link": "shopify://collections/framesi",
             "open_new_tab": false
           }
@@ -303,7 +303,7 @@
           "type": "card",
           "name": "Revolution",
           "settings": {
-            "image": "shopify://shop_images/revolution-750x750.webp",
+            "image": "shopify://shop_images/sale-revolution-750x750.webp",
             "link": "shopify://collections/revolution",
             "open_new_tab": false
           }
@@ -312,7 +312,7 @@
           "type": "card",
           "name": "ELF",
           "settings": {
-            "image": "shopify://shop_images/elf-750x750.webp",
+            "image": "shopify://shop_images/sale-elf-750x750.webp",
             "link": "shopify://collections/elf",
             "open_new_tab": false
           }
@@ -321,7 +321,7 @@
           "type": "card",
           "name": "Ordinary",
           "settings": {
-            "image": "shopify://shop_images/the-ordinary-750x750.webp",
+            "image": "shopify://shop_images/sale-the-ordinary-750x750.webp",
             "link": "shopify://collections/to",
             "open_new_tab": false
           }
@@ -340,7 +340,7 @@
           "type": "card",
           "name": "Miss Rose",
           "settings": {
-            "image": "shopify://shop_images/Miss-Rose_8736acef-9f38-4543-81a0-82e3176b498d.jpg",
+            "image": "shopify://shop_images/sale-miss-rose-500x500.webp",
             "link": "shopify://collections/miss-rose",
             "open_new_tab": false
           }
@@ -427,7 +427,7 @@
           "type": "card",
           "name": "Vaseline",
           "settings": {
-            "image": "shopify://shop_images/vaseline-1254x1254.webp",
+            "image": "shopify://shop_images/sale-vaseline-500x500.webp",
             "link": "shopify://collections/vaseline",
             "open_new_tab": false
           }
@@ -436,7 +436,7 @@
           "type": "card",
           "name": "L.A. Girl",
           "settings": {
-            "image": "shopify://shop_images/la-girl-1254x1254_d7d2708b-f6cc-4ffd-b861-be674b7327e6.webp",
+            "image": "shopify://shop_images/sale-la-girl-500x500.webp",
             "link": "shopify://collections/l-a-girl",
             "open_new_tab": false
           }
@@ -445,7 +445,7 @@
           "type": "card",
           "name": "PinkFlash",
           "settings": {
-            "image": "shopify://shop_images/pink-flash-1254x1254_88a4fe18-a499-4e3a-b6a7-4a34c74c5c1f.webp",
+            "image": "shopify://shop_images/sale-pink-flash-500x500.webp",
             "link": "shopify://collections/pinkflash",
             "open_new_tab": false
           }
@@ -454,7 +454,7 @@
           "type": "card",
           "name": "Philips",
           "settings": {
-            "image": "shopify://shop_images/philips-1254x1254_2dd3fff7-04dd-4444-be1f-cf22682dc207.webp",
+            "image": "shopify://shop_images/sale-philips-500x500.webp",
             "link": "shopify://collections/philips",
             "open_new_tab": false
           }
@@ -491,7 +491,7 @@
           "type": "card",
           "name": "La Roche Posay",
           "settings": {
-            "image": "shopify://shop_images/la-roche-posay-1254x1254_276a55eb-798e-4e9e-a3df-8a31567b24a4.webp",
+            "image": "shopify://shop_images/sale-la-roche-posay-500x500.webp",
             "link": "shopify://collections/la-roche-posay",
             "open_new_tab": false
           }
@@ -500,7 +500,7 @@
           "type": "card",
           "name": "FreshLabs",
           "settings": {
-            "image": "shopify://shop_images/freshlabs-1563x1563_16e963b8-83aa-4f5c-83b8-12d4bc3986cb.webp",
+            "image": "shopify://shop_images/sale-fresh-labs-500x500.webp",
             "link": "shopify://collections/freshlabs",
             "open_new_tab": false
           }
@@ -509,7 +509,7 @@
           "type": "card",
           "name": "Bioaqua",
           "settings": {
-            "image": "shopify://shop_images/bioaqua-750x750_43f312e0-1b47-4deb-a0ee-7114e594094c.webp",
+            "image": "shopify://shop_images/sale-bioaqua-750x750.webp",
             "link": "shopify://collections/bioaqua",
             "open_new_tab": false
           }
@@ -934,7 +934,7 @@
           "type": "card",
           "name": "Kryolan",
           "settings": {
-            "image": "shopify://shop_images/kryolan-500x500_aefd10b2-354d-4721-be03-0e7f43babe57.webp",
+            "image": "shopify://shop_images/sale-kryolan-500x500.webp",
             "link": "shopify://collections/kryolan",
             "open_new_tab": false
           }
@@ -943,7 +943,7 @@
           "type": "card",
           "name": "Framesi",
           "settings": {
-            "image": "shopify://shop_images/framesi-500x500_20ecaeb3-51e7-4ea5-b1ed-b982f1d00b9f.webp",
+            "image": "shopify://shop_images/sale-framesi-500x500.webp",
             "link": "shopify://collections/framesi",
             "open_new_tab": false
           }
@@ -961,7 +961,7 @@
           "type": "card",
           "name": "Luscious Cosmetics",
           "settings": {
-            "image": "shopify://shop_images/luscious-500x500_8cec5566-89b2-49ae-94c5-484df6c85099.webp",
+            "image": "shopify://shop_images/sale-luscious-500x500.webp",
             "link": "shopify://collections/luscious-cosmetics",
             "open_new_tab": false
           }
@@ -970,7 +970,7 @@
           "type": "card",
           "name": "Luxe Basics",
           "settings": {
-            "image": "shopify://shop_images/luxe-basics-1254x1254_da2afd2c-97e7-4307-99b6-20e859739dc2.webp",
+            "image": "shopify://shop_images/sale-luxe-basics-500x500.webp",
             "link": "shopify://collections/luxe-basics",
             "open_new_tab": false
           }
@@ -979,7 +979,7 @@
           "type": "card",
           "name": "Estelin",
           "settings": {
-            "image": "shopify://shop_images/estelin-500x500_0113cd59-c07d-4039-91b5-2456248e1599.webp",
+            "image": "shopify://shop_images/sale-estelin-500x500.webp",
             "link": "shopify://collections/estelin",
             "open_new_tab": false
           }
@@ -1093,7 +1093,7 @@
           "type": "card",
           "name": "Lamel",
           "settings": {
-            "image": "shopify://shop_images/lamel-500x500_1327c183-fb15-4d52-b8a5-c0325ebcc22e.webp",
+            "image": "shopify://shop_images/sale-lamel-500x500.webp",
             "link": "shopify://collections/lamel",
             "open_new_tab": false
           }
@@ -1102,7 +1102,7 @@
           "type": "card",
           "name": "L'Oréal Paris",
           "settings": {
-            "image": "shopify://shop_images/loreal-500x500_2063f1b1-7a73-4df4-a405-4c83e00197f0.webp",
+            "image": "shopify://shop_images/sale-loreal-500x500.webp",
             "link": "shopify://collections/loreal-paris",
             "open_new_tab": false
           }
@@ -1111,7 +1111,7 @@
           "type": "card",
           "name": "GOSH",
           "settings": {
-            "image": "shopify://shop_images/gosh-500x500_00f161b7-4b55-4b6c-9914-81361d6edbea.webp",
+            "image": "shopify://shop_images/sale-gosh-500x500.webp",
             "link": "shopify://collections/gosh",
             "open_new_tab": false
           }
@@ -1129,7 +1129,7 @@
           "type": "card",
           "name": "Bleuface",
           "settings": {
-            "image": "shopify://shop_images/bleuface-1254x1254_10648936-d603-42d6-ac05-c794cb4e53af.webp",
+            "image": "shopify://shop_images/sale-blueface-500x500.webp",
             "link": "shopify://collections/bleuface",
             "open_new_tab": false
           }
@@ -1138,7 +1138,7 @@
           "type": "card",
           "name": "OneSkin",
           "settings": {
-            "image": "shopify://shop_images/oneskin-500x500_0b654b34-2304-4d80-9196-b61289844da8.webp",
+            "image": "shopify://shop_images/sale-one-skin-500x500.webp",
             "link": "shopify://collections/oneskin",
             "open_new_tab": false
           }
@@ -1147,7 +1147,7 @@
           "type": "card",
           "name": "Bath & Body",
           "settings": {
-            "image": "shopify://shop_images/bandbw-500x500_3adb5c06-2bc4-4822-80b5-279f6f51aeeb.webp",
+            "image": "shopify://shop_images/sale-bath-and-body-500x500.webp",
             "link": "shopify://collections/bath-body-works",
             "open_new_tab": false
           }
@@ -1501,7 +1501,7 @@
           "type": "card",
           "name": "Huda Beauty",
           "settings": {
-            "image": "shopify://shop_images/huda-beauty-easy-blur-flatlay-1254x1254_c3530dac-413e-4984-b623-6aa3310a5951.webp",
+            "image": "shopify://shop_images/sale-huda-beauty-500x500.webp",
             "link": "shopify://collections/huda-beauty",
             "open_new_tab": false
           }
@@ -1510,7 +1510,7 @@
           "type": "card",
           "name": "NYX",
           "settings": {
-            "image": "shopify://shop_images/nyx-500x500_724ce8f3-e8fd-4157-aa8c-00de97719ed9.webp",
+            "image": "shopify://shop_images/sale-nyx-500x500.webp",
             "link": "shopify://collections/nyx",
             "open_new_tab": false
           }
@@ -1519,7 +1519,7 @@
           "type": "card",
           "name": "Morphe",
           "settings": {
-            "image": "shopify://shop_images/morphe-500x500_530a046d-f8ef-40b6-962b-43ebe47b0954.webp",
+            "image": "shopify://shop_images/sale-morphe-500x500.webp",
             "link": "shopify://collections/morphe",
             "open_new_tab": false
           }
@@ -1650,7 +1650,7 @@
           "type": "card",
           "name": "Rhode",
           "settings": {
-            "image": "shopify://shop_images/rhode-1254x1254_75058cbc-6566-474c-a203-1cf986e7b760.webp",
+            "image": "shopify://shop_images/sale-rhode-500x500.webp",
             "link": "shopify://collections/rhode",
             "open_new_tab": false
           }
@@ -1659,7 +1659,7 @@
           "type": "card",
           "name": "Wishful",
           "settings": {
-            "image": "shopify://shop_images/wishful-1254x1254_349a5ca2-8a6c-40c7-8cfc-9fdfd51e6eb4.webp",
+            "image": "shopify://shop_images/sale-wishful-500x500.webp",
             "link": "shopify://collections/wishful",
             "open_new_tab": false
           }
@@ -1668,7 +1668,7 @@
           "type": "card",
           "name": "Glow Recipe",
           "settings": {
-            "image": "shopify://shop_images/glow-recipe-1254x1254_0d06b5c4-88fd-4ae8-8d23-e6f7e5096242.webp",
+            "image": "shopify://shop_images/sale-glow-recipe-500x500.webp",
             "link": "shopify://collections/glow-recipe",
             "open_new_tab": false
           }
@@ -1697,7 +1697,7 @@
           "type": "card",
           "name": "Sheglam",
           "settings": {
-            "image": "shopify://shop_images/sheglam-500x500_cecb3c51-10b7-4a94-8aff-8e94048e2f2c.webp",
+            "image": "shopify://shop_images/sale-sheglam-500x500.webp",
             "link": "shopify://collections/sheglam",
             "open_new_tab": false
           }
@@ -1706,7 +1706,7 @@
           "type": "card",
           "name": "Tarte",
           "settings": {
-            "image": "shopify://shop_images/tarte-500x500_7b9962ca-5cd7-496c-8618-f5312a32d4e8.webp",
+            "image": "shopify://shop_images/sale-tarte-500x500.webp",
             "link": "shopify://collections/tarte",
             "open_new_tab": false
           }
@@ -1715,7 +1715,7 @@
           "type": "card",
           "name": "Charlotte Tilbury",
           "settings": {
-            "image": "shopify://shop_images/charlotte-tilbury-500x500_b96ac32e-01a4-451e-b117-59f7b394d575.webp",
+            "image": "shopify://shop_images/sale-charlotte-tilbury-500x500.webp",
             "link": "shopify://collections/charlotte-tilbury-1",
             "open_new_tab": false
           }
@@ -1724,7 +1724,7 @@
           "type": "card",
           "name": "Dior",
           "settings": {
-            "image": "shopify://shop_images/dior-500x500_10679c0d-1761-459c-966c-2ed6b9bc9f36.webp",
+            "image": "shopify://shop_images/sale-dior-500x500.webp",
             "link": "shopify://collections/dior",
             "open_new_tab": false
           }
@@ -1733,7 +1733,7 @@
           "type": "card",
           "name": "Olaplex",
           "settings": {
-            "image": "shopify://shop_images/olaplex-1254x1254_94febaea-099d-4f8a-a9cc-cd06cc6f4eb5.webp",
+            "image": "shopify://shop_images/sale-olaplex-500x500.webp",
             "link": "shopify://collections/olaplex",
             "open_new_tab": false
           }
@@ -1742,7 +1742,7 @@
           "type": "card",
           "name": "Rare Beauty",
           "settings": {
-            "image": "shopify://shop_images/rare-beauty-1254x1254_ebc3e086-8adc-4f9c-9517-d67bdb912450.webp",
+            "image": "shopify://shop_images/sale-rare-beauty-500x500.webp",
             "link": "shopify://collections/rare-beauty",
             "open_new_tab": false
           }
@@ -1805,7 +1805,7 @@
           "type": "card",
           "name": "Janssen",
           "settings": {
-            "image": "shopify://shop_images/janssen-600x375.webp",
+            "image": "shopify://shop_images/sale-janssen-600x375.webp",
             "link": "shopify://collections/janssen",
             "open_new_tab": false
           }
@@ -1927,7 +1927,7 @@
           "type": "card",
           "name": "Essence",
           "settings": {
-            "image": "shopify://shop_images/essence-600x375.webp",
+            "image": "shopify://shop_images/sale-essence-600x375.webp",
             "link": "shopify://collections/essence",
             "open_new_tab": false
           }
@@ -1936,7 +1936,7 @@
           "type": "card",
           "name": "Garnier",
           "settings": {
-            "image": "shopify://shop_images/garnier-600x375.webp",
+            "image": "shopify://shop_images/sale-garnier-600x375.webp",
             "link": "shopify://collections/garnier",
             "open_new_tab": false
           }
@@ -1945,7 +1945,7 @@
           "type": "card",
           "name": "Trouble Maker",
           "settings": {
-            "image": "shopify://shop_images/trouble-maker-600x375_fcb79dee-f3f3-4584-8e0f-ca4839011465.webp",
+            "image": "shopify://shop_images/sale-trouble-maker-600x375.webp",
             "link": "shopify://collections/trouble-maker",
             "open_new_tab": false
           }
@@ -1954,7 +1954,7 @@
           "type": "card",
           "name": "Rimmel London",
           "settings": {
-            "image": "shopify://shop_images/rimmel-600x375_2af19f93-b492-4f2c-a5a1-8f79dd855fad.webp",
+            "image": "shopify://shop_images/sale-rimmel-600x375.webp",
             "link": "shopify://collections/rimmel-london",
             "open_new_tab": false
           }
@@ -1972,7 +1972,7 @@
           "type": "card",
           "name": "Bourjois",
           "settings": {
-            "image": "shopify://shop_images/bourjois-600x375_4299e918-18cd-46af-9c67-3dccae11d9da.webp",
+            "image": "shopify://shop_images/sale-bourjois-600x375.webp",
             "link": "shopify://collections/bourjois",
             "open_new_tab": false
           }
@@ -2021,8 +2021,8 @@
         "banner_nrAdDN": {
           "type": "banner",
           "settings": {
-            "desktop_image": "shopify://shop_images/korean-brand-main-banner-desktop-2746x572_29667d7c-9f95-4871-816c-57d0bd67b6cd.webp",
-            "mobile_image": "shopify://shop_images/korean-brand-main-banner-600x300_b9de48b3-d777-48c6-81f0-7f7357f4d2e4.webp",
+            "desktop_image": "shopify://shop_images/sale-korean-brand-main-banner-2746x572.webp",
+            "mobile_image": "shopify://shop_images/sale-korean-brand-main-banner-600x300.webp",
             "link": "shopify://pages/korean-brand-k-beauty",
             "open_new_tab": false
           }
@@ -2378,7 +2378,7 @@
           "type": "category",
           "name": "Color WOW",
           "settings": {
-            "image": "shopify://shop_images/Colorwow_ac7eb82e-780a-473b-a561-732983a84512.jpg",
+            "image": "shopify://shop_images/sale-color-wow-500x500.webp",
             "label": "",
             "link": "shopify://collections/color-wow",
             "card_background": "rgba(0,0,0,0)"
@@ -2388,7 +2388,7 @@
           "type": "category",
           "name": "Femina",
           "settings": {
-            "image": "shopify://shop_images/Femina_8f9abe3d-70ca-4bed-b60a-ddd2c230d2f2.jpg",
+            "image": "shopify://shop_images/sale-femina-500x500.webp",
             "label": "",
             "link": "shopify://collections/femina",
             "card_background": "rgba(0,0,0,0)"
@@ -2408,7 +2408,7 @@
           "type": "category",
           "name": "Schwarzkopf",
           "settings": {
-            "image": "shopify://shop_images/Schwarzkopf_cf4059bd-92e1-49d1-a336-e0345c9bcc12.jpg",
+            "image": "shopify://shop_images/sale-schwarzkopf-500x500.webp",
             "label": "",
             "link": "shopify://collections/schwarzkopf",
             "card_background": "rgba(0,0,0,0)"
@@ -2428,7 +2428,7 @@
           "type": "category",
           "name": "Just For Men",
           "settings": {
-            "image": "shopify://shop_images/JFM_b0efdaf8-22af-4e7f-88d8-79faf0de1126.jpg",
+            "image": "shopify://shop_images/sale-just-for-men-500x500.webp",
             "label": "",
             "link": "shopify://collections/just-for-men",
             "card_background": "rgba(0,0,0,0)"
@@ -2560,8 +2560,8 @@
         "banner_Kt9k6X": {
           "type": "banner",
           "settings": {
-            "desktop_image": "shopify://shop_images/chinesse-banner-desktop-2746x572_849ca2d2-4a73-4df9-b04a-665328b68668.webp",
-            "mobile_image": "shopify://shop_images/chinesse-banner-1774x887_821387e1-36dc-4a5c-aae6-78a28e93f21d.webp",
+            "desktop_image": "shopify://shop_images/sale-chinese-beauty-main-banner-2746x572.webp",
+            "mobile_image": "shopify://shop_images/sale-chinese-beauty-main-banner-600x300.webp",
             "link": "shopify://collections/chinese-brands",
             "open_new_tab": false
           }
