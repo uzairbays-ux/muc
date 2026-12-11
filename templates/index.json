@@ -284,7 +284,7 @@
           "type": "card",
           "name": "CeraVe",
           "settings": {
-            "image": "shopify://shop_images/cerave-1254x1254.webp",
+            "image": "shopify://shop_images/sale-cerave-750x750.webp",
             "link": "shopify://collections/cerave-official",
             "open_new_tab": false
           }
@@ -481,7 +481,7 @@
           "type": "card",
           "name": "CeraVe",
           "settings": {
-            "image": "shopify://shop_images/cerave-1254x1254.webp",
+            "image": "shopify://shop_images/sale-cerave-750x750.webp",
             "link": "shopify://collections/cerave-official",
             "open_new_tab": false
           }
@@ -490,7 +490,7 @@
           "type": "card",
           "name": "La Roche Posay",
           "settings": {
-            "image": "shopify://shop_images/sale-la-roche-posay-500x500.webp",
+            "image": "shopify://shop_images/sale-la-roche-posay-v2-500x500.webp",
             "link": "shopify://collections/la-roche-posay",
             "open_new_tab": false
           }
@@ -1953,7 +1953,7 @@
           "type": "card",
           "name": "Rimmel London",
           "settings": {
-            "image": "shopify://shop_images/sale-rimmel-600x375.webp",
+            "image": "shopify://shop_images/sale-rimmel-v2-600x375.webp",
             "link": "shopify://collections/rimmel-london",
             "open_new_tab": false
           }
@@ -1971,7 +1971,7 @@
           "type": "card",
           "name": "Bourjois",
           "settings": {
-            "image": "shopify://shop_images/sale-bourjois-600x375.webp",
+            "image": "shopify://shop_images/sale-bourjois-v2-600x375.webp",
             "link": "shopify://collections/bourjois",
             "open_new_tab": false
           }
