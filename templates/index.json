@@ -2680,6 +2680,56 @@
             "link": "shopify://products/6148268752355",
             "card_background": "rgba(0,0,0,0)"
           }
+        },
+        "category_kjpinkflash": {
+          "type": "category",
+          "name": "Pink Flash",
+          "settings": {
+            "image": "shopify://shop_images/pink-flash-750x750.webp",
+            "label": "",
+            "link": "shopify://collections/pinkflash",
+            "card_background": "rgba(0,0,0,0)"
+          }
+        },
+        "category_kjmissrose": {
+          "type": "category",
+          "name": "Miss Rose",
+          "settings": {
+            "image": "shopify://shop_images/miss-rose-750x750.webp",
+            "label": "",
+            "link": "shopify://collections/miss-rose",
+            "card_background": "rgba(0,0,0,0)"
+          }
+        },
+        "category_kjksone": {
+          "type": "category",
+          "name": "KS One",
+          "settings": {
+            "image": "shopify://shop_images/ks-one-750x750.webp",
+            "label": "",
+            "link": "/collections/vendors?q=KS%20One",
+            "card_background": "rgba(0,0,0,0)"
+          }
+        },
+        "category_kjluckymodel": {
+          "type": "category",
+          "name": "Lucky Model",
+          "settings": {
+            "image": "shopify://shop_images/lucky-model-750x750.webp",
+            "label": "",
+            "link": "/collections/vendors?q=Lucky%20Model",
+            "card_background": "rgba(0,0,0,0)"
+          }
+        },
+        "category_kjemelie": {
+          "type": "category",
+          "name": "Emelie",
+          "settings": {
+            "image": "shopify://shop_images/emelie-750x750.webp",
+            "label": "",
+            "link": "shopify://collections/emelie",
+            "card_background": "rgba(0,0,0,0)"
+          }
         }
       },
       "block_order": [
@@ -2692,7 +2742,12 @@
         "category_Kky8cK",
         "category_BpHehb",
         "category_fMkPJe",
-        "category_yaLU7d"
+        "category_yaLU7d",
+        "category_kjpinkflash",
+        "category_kjmissrose",
+        "category_kjksone",
+        "category_kjluckymodel",
+        "category_kjemelie"
       ],
       "name": "che",
       "settings": {
