@@ -962,13 +962,20 @@ export class Slideshow extends Component {
     // Batch writes to the DOM
     scheduler.schedule(() => {
       // Update aria-hidden based on visibility
+      // Read every rect first, then write, so the browser lays out once
+      // instead of once per slide.
       const box = this.getBoundingClientRect();
-      slides.forEach((slide) => {
-        const isVisible = visibleSlides.includes(slide);
+      const states = slides.map((slide) => {
         const rect = slide.getBoundingClientRect();
-        const fullyOut = rect.right <= box.left + 1 || rect.left >= box.right - 1;
-        setSlideHidden(slide, !isVisible, fullyOut);
+        return {
+          slide,
+          isVisible: visibleSlides.includes(slide),
+          fullyOut: rect.right <= box.left + 1 || rect.left >= box.right - 1,
+        };
       });
+      for (const { slide, isVisible, fullyOut } of states) {
+        setSlideHidden(slide, !isVisible, fullyOut);
+      }
     });
 
     return visibleSlides.length;
