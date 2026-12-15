@@ -1,6 +1,78 @@
 {% assign productWidget = closest.product.selected_or_first_available_variant.price | divided_by: 100 %}
 {% if productWidget <= 20000 %}
 
+
+<div class="baadmay-gateway-wrapper baadmay-product-grid-item {% if class %}{{ class }}{% endif %}">
+  <div class="baadmay-para">
+    <div class="logo-wrapper">
+      <a class="baadmay-modal" data-vbtype="inline" data-overlayclose="false" data-maxwidth="620px" href="#baadmay-content">
+        <img src="{{ 'baadmay-short-logo.webp' | asset_url }}" alt="BaadMay" width="16" height="16"/>
+      </a>
+    </div>
+    <div class="baadmay-price">
+      <p>Pay only</p>
+       <a
+        class="baadmay-modal"
+        data-vbtype="inline"
+        data-overlayclose="false"
+        data-maxwidth="620px"
+        href="#baadmay-content"
+      >
+      <p class="baadmay-currency">
+        {% for currency in shop.enabled_currencies %}
+          {% if currency.iso_code == shop.currency -%}
+            Rs.{% break %}
+          {% endif %}
+        {% endfor %}
+      </p>
+      <p class="baadmay-price-split">
+      <span class="price-divide" total-prod-price="{{ closest.product.selected_or_first_available_variant.price | divided_by: 100 }}">
+  {{ closest.product.selected_or_first_available_variant.price | times: 1.15 | divided_by: 3 | floor | divided_by: 1 | money_without_currency | split: '.' | first }}
+</span>
+      </p>
+    </a>
+      <p>now</p>
+    </div>
+    <div id="baadmay-content" style="display:none;">
+      <a href="#" class="baadmay-popup-close">
+        <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8.99915 1L1 8.99914" stroke="white" stroke-width="2" stroke-linecap="round" />
+          <path d="M8.99915 9L1 1.00085" stroke="white" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </a>
+      <div class="baadmay-popup-head">
+        <p class="h3 baadmay-heading">Pay for your purchase, thora abhi, baqi?</p>
+        <img src="https://baadmay.com/assets/baadmay-logo-white.svg" alt="baadmay logo" width="184" height="42">
+        <div class="baadmay-info-box">
+          <div class="baadmay-info-item">
+            <img src="https://baadmay.com/assets/icon-calendar.svg" alt="Icon Calendar"  width="80" height="80">
+            <p>Pay in 3 Easy Installments</p>
+          </div>
+        </div>
+      </div>
+      <div class="baadmay-popup-content">
+        <p class="h3 baadmay-heading baadmay-color-dark text-center mt-40 mb-24">Added items to your cart?</p>
+        <div class="baadmay-info-box compact-box">
+          <div class="baadmay-info-item">
+            <img src="https://baadmay.com/assets/icon-checkout.svg" alt="Icon Checkout"  width="48" height="48">
+            <p>Select BaadMay at Checkout</p>
+          </div>
+          <div class="baadmay-info-item">
+            <img src="https://baadmay.com/assets/icon-account-details.svg" alt="Icon Account Details"  width="48" height="48">
+            <p>Verify your account details</p>
+          </div>
+          <div class="baadmay-info-item">
+            <img src="https://baadmay.com/assets/icon-pay-first-installment.svg" alt="Icon Pay First Installment"  width="48" height="48">
+            <p>Pay only your first installment now</p>
+          </div>
+        </div>
+        <p class="h3 baadmay-heading baadmay-color-primary text-center mt-32 mt-sm-24 mb-0">Let’s shop and pay BaadMay !</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endif %}
+
 {% stylesheet %}
   .baadmay-product-grid-item {
     margin-bottom: 10px;
@@ -112,74 +184,3 @@ display: flex;
   }
 
 {% endstylesheet %}
-
-<div class="baadmay-gateway-wrapper baadmay-product-grid-item {% if class %}{{ class }}{% endif %}">
-  <div class="baadmay-para">
-    <div class="logo-wrapper">
-      <a class="baadmay-modal" data-vbtype="inline" data-overlayclose="false" data-maxwidth="620px" href="#baadmay-content">
-        <img src="{{ 'baadmay-short-logo.webp' | asset_url }}" alt="BaadMay" width="16" height="16"/>
-      </a>
-    </div>
-    <div class="baadmay-price">
-      <p>Pay only</p>
-       <a
-        class="baadmay-modal"
-        data-vbtype="inline"
-        data-overlayclose="false"
-        data-maxwidth="620px"
-        href="#baadmay-content"
-      >
-      <p class="baadmay-currency">
-        {% for currency in shop.enabled_currencies %}
-          {% if currency.iso_code == shop.currency -%}
-            Rs.{% break %}
-          {% endif %}
-        {% endfor %}
-      </p>
-      <p class="baadmay-price-split">
-      <span class="price-divide" total-prod-price="{{ closest.product.selected_or_first_available_variant.price | divided_by: 100 }}">
-  {{ closest.product.selected_or_first_available_variant.price | times: 1.15 | divided_by: 3 | floor | divided_by: 1 | money_without_currency | split: '.' | first }}
-</span>
-      </p>
-    </a>
-      <p>now</p>
-    </div>
-    <div id="baadmay-content" style="display:none;">
-      <a href="#" class="baadmay-popup-close">
-        <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M8.99915 1L1 8.99914" stroke="white" stroke-width="2" stroke-linecap="round" />
-          <path d="M8.99915 9L1 1.00085" stroke="white" stroke-width="2" stroke-linecap="round" />
-        </svg>
-      </a>
-      <div class="baadmay-popup-head">
-        <p class="h3 baadmay-heading">Pay for your purchase, thora abhi, baqi?</p>
-        <img src="https://baadmay.com/assets/baadmay-logo-white.svg" alt="baadmay logo" width="184" height="42">
-        <div class="baadmay-info-box">
-          <div class="baadmay-info-item">
-            <img src="https://baadmay.com/assets/icon-calendar.svg" alt="Icon Calendar"  width="80" height="80">
-            <p>Pay in 3 Easy Installments</p>
-          </div>
-        </div>
-      </div>
-      <div class="baadmay-popup-content">
-        <p class="h3 baadmay-heading baadmay-color-dark text-center mt-40 mb-24">Added items to your cart?</p>
-        <div class="baadmay-info-box compact-box">
-          <div class="baadmay-info-item">
-            <img src="https://baadmay.com/assets/icon-checkout.svg" alt="Icon Checkout"  width="48" height="48">
-            <p>Select BaadMay at Checkout</p>
-          </div>
-          <div class="baadmay-info-item">
-            <img src="https://baadmay.com/assets/icon-account-details.svg" alt="Icon Account Details"  width="48" height="48">
-            <p>Verify your account details</p>
-          </div>
-          <div class="baadmay-info-item">
-            <img src="https://baadmay.com/assets/icon-pay-first-installment.svg" alt="Icon Pay First Installment"  width="48" height="48">
-            <p>Pay only your first installment now</p>
-          </div>
-        </div>
-        <p class="h3 baadmay-heading baadmay-color-primary text-center mt-32 mt-sm-24 mb-0">Let’s shop and pay BaadMay !</p>
-      </div>
-    </div>
-  </div>
-</div>
-{% endif %}
