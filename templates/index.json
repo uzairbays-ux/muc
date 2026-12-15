@@ -413,6 +413,15 @@
             "open_new_tab": false
           }
         },
+        "card_kjnivea": {
+          "type": "card",
+          "name": "Nivea",
+          "settings": {
+            "image": "shopify://shop_images/sale-nivea-500x500.webp",
+            "link": "/collections/vendors?q=Nivea",
+            "open_new_tab": false
+          }
+        },
         "card_Rqd7UJ": {
           "type": "card",
           "name": "Swiss Miss",
@@ -516,6 +525,7 @@
       },
       "block_order": [
         "card_nwaVMj",
+        "card_kjnivea",
         "card_Rqd7UJ",
         "card_8dxtQP",
         "card_ta6w88",
