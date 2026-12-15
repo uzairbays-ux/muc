@@ -1,0 +1,193 @@
+{%- liquid
+  assign s = section.settings
+-%}
+<div
+  class="kjl-features kjl-features--{{ s.style }}"
+  style="--kjl-bg: {{ s.bg }}; --kjl-fg: {{ s.fg }}; --kjl-accent: {{ s.accent }}; padding-block: {{ s.padding_top }}px {{ s.padding_bottom }}px;"
+>
+  <div class="kjl-wrap">
+    {%- if s.heading != blank -%}
+      <h2 class="kjl-features__heading"><span>{{ s.heading | escape }}</span></h2>
+    {%- endif -%}
+    <ul class="kjl-features__list" role="list">
+      {%- for block in section.blocks -%}
+        <li class="kjl-features__item" {{ block.shopify_attributes }}>
+          {% render 'kj-launch-icon', name: block.settings.icon %}
+          <div class="kjl-features__text">
+            <strong>{{ block.settings.title | escape }}</strong>
+            {%- if block.settings.text != blank -%}
+              <span>{{ block.settings.text | escape }}</span>
+            {%- endif -%}
+          </div>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</div>
+
+{% stylesheet %}
+  .kjl-wrap {
+    width: min(100% - 24px, 1400px);
+    margin-inline: auto;
+  }
+
+  .kjl-features {
+    background: var(--kjl-bg);
+    color: var(--kjl-fg);
+  }
+
+  .kjl-features__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    scroll-snap-type: x proximity;
+  }
+
+  .kjl-features__list::-webkit-scrollbar {
+    display: none;
+  }
+
+  .kjl-features__item {
+    flex: 1 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding-inline: 12px;
+    scroll-snap-align: start;
+  }
+
+  .kjl-features__item + .kjl-features__item {
+    border-inline-start: 1px solid color-mix(in srgb, var(--kjl-fg) 30%, transparent);
+  }
+
+  .kjl-icon {
+    width: 30px;
+    height: 30px;
+    flex: none;
+  }
+
+  .kjl-features__text {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.8125rem;
+    line-height: 1.25;
+  }
+
+  .kjl-features__text strong {
+    font-weight: 600;
+  }
+
+  .kjl-features--bar .kjl-features__text {
+    max-width: 9em;
+  }
+
+  .kjl-features--cards .kjl-features__list {
+    align-items: flex-start;
+  }
+
+  .kjl-features--cards .kjl-features__item {
+    flex: 1 0 150px;
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .kjl-features--cards .kjl-icon {
+    width: 34px;
+    height: 34px;
+    color: var(--kjl-accent);
+  }
+
+  .kjl-features--cards .kjl-features__text {
+    align-items: center;
+    gap: 2px;
+  }
+
+  .kjl-features--cards .kjl-features__text span {
+    max-width: 14em;
+    opacity: 0.85;
+  }
+
+  .kjl-features__heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 0 0 20px;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(1.25rem, 3.4vw, 1.75rem);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--kjl-accent);
+    text-align: center;
+  }
+
+  .kjl-features__heading::before,
+  .kjl-features__heading::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: currentcolor;
+    opacity: 0.5;
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Launch icon strip",
+  "tag": "section",
+  "max_blocks": 8,
+  "settings": [
+    {
+      "type": "select",
+      "id": "style",
+      "label": "Style",
+      "options": [
+        { "value": "bar", "label": "Bar (icon beside text)" },
+        { "value": "cards", "label": "Cards (icon above text)" }
+      ],
+      "default": "bar"
+    },
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "color", "id": "bg", "label": "Background", "default": "#0B2A5B" },
+    { "type": "color", "id": "fg", "label": "Text", "default": "#FFFFFF" },
+    { "type": "color", "id": "accent", "label": "Heading and icon colour (cards)", "default": "#0B2A5B" },
+    { "type": "range", "id": "padding_top", "label": "Top spacing", "min": 0, "max": 80, "step": 4, "unit": "px", "default": 16 },
+    { "type": "range", "id": "padding_bottom", "label": "Bottom spacing", "min": 0, "max": 80, "step": 4, "unit": "px", "default": 16 }
+  ],
+  "blocks": [
+    {
+      "type": "feature",
+      "name": "Feature",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "options": [
+            { "value": "shield", "label": "Shield" },
+            { "value": "clock", "label": "Clock" },
+            { "value": "layers", "label": "Layers" },
+            { "value": "leaf", "label": "Leaf" },
+            { "value": "drop", "label": "Drop" },
+            { "value": "mask", "label": "Mask" },
+            { "value": "flask", "label": "Flask" },
+            { "value": "camera", "label": "Camera" },
+            { "value": "check", "label": "Check" },
+            { "value": "diamond", "label": "Diamond" }
+          ],
+          "default": "shield"
+        },
+        { "type": "text", "id": "title", "label": "Title", "default": "Pro-Grade Quality" },
+        { "type": "text", "id": "text", "label": "Description" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Launch icon strip" }]
+}
+{% endschema %}
