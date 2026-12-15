@@ -415,7 +415,7 @@
         },
         "card_kjnivea": {
           "type": "card",
-          "name": "Nivea",
+          "name": "NIVEA",
           "settings": {
             "image": "shopify://shop_images/sale-nivea-500x500.webp",
             "link": "/collections/vendors?q=Nivea",
