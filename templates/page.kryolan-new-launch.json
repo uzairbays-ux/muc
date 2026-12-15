@@ -536,7 +536,7 @@
       "name": "Face collection tiles",
       "settings": {
         "columns": 3,
-        "columns_mobile": 2,
+        "columns_mobile": "2",
         "ink": "#0B2A5B",
         "bg": "#FAF7F5",
         "tile_bg": "#F3ECE8",
