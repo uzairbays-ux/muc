@@ -166,7 +166,7 @@
   }
 {% endstylesheet %}
 
-<script>
+{% javascript %}
   (function () {
     if (window.__kjWishInit) return;
     window.__kjWishInit = true;
@@ -224,4 +224,4 @@
     // Re-mark after the grid morphs (filtering / infinite scroll).
     document.addEventListener('shopify:section:load', function () { mark(); });
   })();
-</script>
+{% endjavascript %}

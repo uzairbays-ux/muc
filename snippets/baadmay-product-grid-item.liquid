@@ -1,7 +1,7 @@
 {% assign productWidget = closest.product.selected_or_first_available_variant.price | divided_by: 100 %}
 {% if productWidget <= 20000 %}
 
-<style>
+{% stylesheet %}
   .baadmay-product-grid-item {
     margin-bottom: 10px;
     margin-top: 0px;
@@ -111,7 +111,7 @@ display: flex;
     }
   }
 
-</style>
+{% endstylesheet %}
 
 <div class="baadmay-gateway-wrapper baadmay-product-grid-item {% if class %}{{ class }}{% endif %}">
   <div class="baadmay-para">
