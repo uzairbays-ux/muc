@@ -277,6 +277,11 @@
     height: var(--icon-size-md);
   }
 
+  /* Block-level wrapper: an inline one leaves baseline space below and lifts the icon 3px */
+  .account-button__icon {
+    display: flex;
+  }
+
   .account-button__icon,
   .account-button__text {
     color: var(--color-account-icon);
