@@ -171,8 +171,8 @@
         "slide_4mM8cj": {
           "type": "slide",
           "settings": {
-            "desktop_image": "shopify://shop_images/sale-main-banner-1920x750.webp",
-            "mobile_image": "shopify://shop_images/sale-main-banner-1920x750.webp",
+            "desktop_image": "shopify://shop_images/festive-sale-main-main-banner-1920-x-750.jpg",
+            "mobile_image": "shopify://shop_images/festive-sale-main-main-banner-1920-x-750.jpg",
             "link": "shopify://collections/sale",
             "open_new_tab": false,
             "alt": ""
@@ -237,7 +237,7 @@
           "type": "card",
           "name": "ST London",
           "settings": {
-            "image": "shopify://shop_images/sale-st-london-750x750.webp",
+            "image": "shopify://shop_images/festive-sale-750x750-st-london.jpg",
             "link": "shopify://collections/st-london",
             "open_new_tab": false
           }
@@ -266,7 +266,7 @@
           "type": "card",
           "name": "Maybelline",
           "settings": {
-            "image": "shopify://shop_images/sale-maybelline-750x750.webp",
+            "image": "shopify://shop_images/festive-sale-750x750-maybelline.jpg",
             "link": "shopify://collections/maybelline",
             "open_new_tab": false
           }
@@ -275,7 +275,7 @@
           "type": "card",
           "name": "Framesi",
           "settings": {
-            "image": "shopify://shop_images/sale-framesi-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-framesi.jpg",
             "link": "shopify://collections/framesi",
             "open_new_tab": false
           }
@@ -284,7 +284,7 @@
           "type": "card",
           "name": "CeraVe",
           "settings": {
-            "image": "shopify://shop_images/sale-cerave-750x750.webp",
+            "image": "shopify://shop_images/festive-sale-750x750-cerave.jpg",
             "link": "shopify://collections/cerave-official",
             "open_new_tab": false
           }
@@ -302,7 +302,7 @@
           "type": "card",
           "name": "Revolution",
           "settings": {
-            "image": "shopify://shop_images/sale-revolution-750x750.webp",
+            "image": "shopify://shop_images/festive-sale-750x750-revolution.jpg",
             "link": "shopify://collections/revolution",
             "open_new_tab": false
           }
@@ -311,7 +311,7 @@
           "type": "card",
           "name": "ELF",
           "settings": {
-            "image": "shopify://shop_images/sale-elf-750x750.webp",
+            "image": "shopify://shop_images/festive-sale-750x750-elf.jpg",
             "link": "shopify://collections/elf",
             "open_new_tab": false
           }
@@ -320,7 +320,7 @@
           "type": "card",
           "name": "Ordinary",
           "settings": {
-            "image": "shopify://shop_images/sale-the-ordinary-750x750.webp",
+            "image": "shopify://shop_images/festive-sale-750x750-the-ordinary.jpg",
             "link": "shopify://collections/to",
             "open_new_tab": false
           }
@@ -339,7 +339,7 @@
           "type": "card",
           "name": "Miss Rose",
           "settings": {
-            "image": "shopify://shop_images/sale-miss-rose-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-750x750-miss-rose.jpg",
             "link": "shopify://collections/miss-rose",
             "open_new_tab": false
           }
@@ -417,7 +417,7 @@
           "type": "card",
           "name": "NIVEA",
           "settings": {
-            "image": "shopify://shop_images/sale-nivea-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-nivea-skin-care.jpg",
             "link": "/collections/vendors?q=Nivea",
             "open_new_tab": false
           }
@@ -435,7 +435,7 @@
           "type": "card",
           "name": "Vaseline",
           "settings": {
-            "image": "shopify://shop_images/sale-vaseline-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-vaseline.jpg",
             "link": "shopify://collections/vaseline",
             "open_new_tab": false
           }
@@ -444,7 +444,7 @@
           "type": "card",
           "name": "L.A. Girl",
           "settings": {
-            "image": "shopify://shop_images/sale-la-girl-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-la-girl.jpg",
             "link": "shopify://collections/l-a-girl",
             "open_new_tab": false
           }
@@ -453,7 +453,7 @@
           "type": "card",
           "name": "PinkFlash",
           "settings": {
-            "image": "shopify://shop_images/sale-pink-flash-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-pink-flash.jpg",
             "link": "shopify://collections/pinkflash",
             "open_new_tab": false
           }
@@ -462,7 +462,7 @@
           "type": "card",
           "name": "Philips",
           "settings": {
-            "image": "shopify://shop_images/sale-philips-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-philips.jpg",
             "link": "shopify://collections/philips",
             "open_new_tab": false
           }
@@ -490,7 +490,7 @@
           "type": "card",
           "name": "CeraVe",
           "settings": {
-            "image": "shopify://shop_images/sale-cerave-750x750.webp",
+            "image": "shopify://shop_images/festive-sale-750x750-cerave.jpg",
             "link": "shopify://collections/cerave-official",
             "open_new_tab": false
           }
@@ -499,7 +499,7 @@
           "type": "card",
           "name": "La Roche Posay",
           "settings": {
-            "image": "shopify://shop_images/sale-la-roche-posay-v2-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-la-roche-posay.jpg",
             "link": "shopify://collections/la-roche-posay",
             "open_new_tab": false
           }
@@ -508,7 +508,7 @@
           "type": "card",
           "name": "FreshLabs",
           "settings": {
-            "image": "shopify://shop_images/sale-fresh-labs-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-fresh-labs.jpg",
             "link": "shopify://collections/freshlabs",
             "open_new_tab": false
           }
@@ -517,7 +517,7 @@
           "type": "card",
           "name": "Bioaqua",
           "settings": {
-            "image": "shopify://shop_images/sale-bioaqua-750x750.webp",
+            "image": "shopify://shop_images/festive-sale-750x750-bioaqua.jpg",
             "link": "shopify://collections/bioaqua",
             "open_new_tab": false
           }
@@ -943,7 +943,7 @@
           "type": "card",
           "name": "Kryolan",
           "settings": {
-            "image": "shopify://shop_images/sale-kryolan-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-kryolan.jpg",
             "link": "shopify://collections/kryolan",
             "open_new_tab": false
           }
@@ -952,7 +952,7 @@
           "type": "card",
           "name": "Framesi",
           "settings": {
-            "image": "shopify://shop_images/sale-framesi-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-framesi.jpg",
             "link": "shopify://collections/framesi",
             "open_new_tab": false
           }
@@ -970,7 +970,7 @@
           "type": "card",
           "name": "Luscious Cosmetics",
           "settings": {
-            "image": "shopify://shop_images/sale-luscious-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-luscious.jpg",
             "link": "shopify://collections/luscious-cosmetics",
             "open_new_tab": false
           }
@@ -979,7 +979,7 @@
           "type": "card",
           "name": "Luxe Basics",
           "settings": {
-            "image": "shopify://shop_images/sale-luxe-basics-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-luxe-basics.jpg",
             "link": "shopify://collections/luxe-basics",
             "open_new_tab": false
           }
@@ -988,7 +988,7 @@
           "type": "card",
           "name": "Estelin",
           "settings": {
-            "image": "shopify://shop_images/sale-estelin-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-estelin.jpg",
             "link": "shopify://collections/estelin",
             "open_new_tab": false
           }
@@ -1102,7 +1102,7 @@
           "type": "card",
           "name": "Lamel",
           "settings": {
-            "image": "shopify://shop_images/sale-lamel-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-lamel.jpg",
             "link": "shopify://collections/lamel",
             "open_new_tab": false
           }
@@ -1111,7 +1111,7 @@
           "type": "card",
           "name": "L'Oréal Paris",
           "settings": {
-            "image": "shopify://shop_images/sale-loreal-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-loreal.jpg",
             "link": "shopify://collections/loreal-paris",
             "open_new_tab": false
           }
@@ -1120,7 +1120,7 @@
           "type": "card",
           "name": "GOSH",
           "settings": {
-            "image": "shopify://shop_images/sale-gosh-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-gosh.jpg",
             "link": "shopify://collections/gosh",
             "open_new_tab": false
           }
@@ -1156,7 +1156,7 @@
           "type": "card",
           "name": "Bath & Body",
           "settings": {
-            "image": "shopify://shop_images/sale-bath-and-body-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-bath-and-body.jpg",
             "link": "shopify://collections/bath-body-works",
             "open_new_tab": false
           }
@@ -1510,7 +1510,7 @@
           "type": "card",
           "name": "Huda Beauty",
           "settings": {
-            "image": "shopify://shop_images/sale-huda-beauty-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-premium-huda-beauty.jpg",
             "link": "shopify://collections/huda-beauty",
             "open_new_tab": false
           }
@@ -1519,7 +1519,7 @@
           "type": "card",
           "name": "NYX",
           "settings": {
-            "image": "shopify://shop_images/sale-nyx-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-premium-nyx.jpg",
             "link": "shopify://collections/nyx",
             "open_new_tab": false
           }
@@ -1528,7 +1528,7 @@
           "type": "card",
           "name": "Morphe",
           "settings": {
-            "image": "shopify://shop_images/sale-morphe-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-premium-morphe.jpg",
             "link": "shopify://collections/morphe",
             "open_new_tab": false
           }
@@ -1659,7 +1659,7 @@
           "type": "card",
           "name": "Rhode",
           "settings": {
-            "image": "shopify://shop_images/sale-rhode-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-premium-rhode.jpg",
             "link": "shopify://collections/rhode",
             "open_new_tab": false
           }
@@ -1668,7 +1668,7 @@
           "type": "card",
           "name": "Wishful",
           "settings": {
-            "image": "shopify://shop_images/sale-wishful-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-premium-wishful.jpg",
             "link": "shopify://collections/wishful",
             "open_new_tab": false
           }
@@ -1677,7 +1677,7 @@
           "type": "card",
           "name": "Glow Recipe",
           "settings": {
-            "image": "shopify://shop_images/sale-glow-recipe-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-premium-glow-recipe.jpg",
             "link": "shopify://collections/glow-recipe",
             "open_new_tab": false
           }
@@ -1706,7 +1706,7 @@
           "type": "card",
           "name": "Sheglam",
           "settings": {
-            "image": "shopify://shop_images/sale-sheglam-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-premium-sheglam.jpg",
             "link": "shopify://collections/sheglam",
             "open_new_tab": false
           }
@@ -1715,7 +1715,7 @@
           "type": "card",
           "name": "Tarte",
           "settings": {
-            "image": "shopify://shop_images/sale-tarte-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-premium-tarte.jpg",
             "link": "shopify://collections/tarte",
             "open_new_tab": false
           }
@@ -1724,7 +1724,7 @@
           "type": "card",
           "name": "Charlotte Tilbury",
           "settings": {
-            "image": "shopify://shop_images/sale-charlotte-tilbury-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-premium-charlotte-tilbury.jpg",
             "link": "shopify://collections/charlotte-tilbury-1",
             "open_new_tab": false
           }
@@ -1733,7 +1733,7 @@
           "type": "card",
           "name": "Dior",
           "settings": {
-            "image": "shopify://shop_images/sale-dior-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-premium-dior.jpg",
             "link": "shopify://collections/dior",
             "open_new_tab": false
           }
@@ -1742,7 +1742,7 @@
           "type": "card",
           "name": "Olaplex",
           "settings": {
-            "image": "shopify://shop_images/sale-olaplex-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-premium-olaplex.jpg",
             "link": "shopify://collections/olaplex",
             "open_new_tab": false
           }
@@ -1751,7 +1751,7 @@
           "type": "card",
           "name": "Rare Beauty",
           "settings": {
-            "image": "shopify://shop_images/sale-rare-beauty-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-premium-rare-beauty.jpg",
             "link": "shopify://collections/rare-beauty",
             "open_new_tab": false
           }
@@ -1814,7 +1814,7 @@
           "type": "card",
           "name": "Janssen",
           "settings": {
-            "image": "shopify://shop_images/sale-janssen-600x375.webp",
+            "image": "shopify://shop_images/festive-sale-600x375-janssen.jpg",
             "link": "shopify://collections/janssen",
             "open_new_tab": false
           }
@@ -1823,7 +1823,7 @@
           "type": "card",
           "name": "FA'RA London",
           "settings": {
-            "image": "shopify://shop_images/Fara_da3aacd2-4c09-4336-8715-24a1b8e5d403.jpg",
+            "image": "shopify://shop_images/festive-sale-600x375-fara-london.jpg",
             "link": "shopify://collections/fara",
             "open_new_tab": false
           }
@@ -1936,7 +1936,7 @@
           "type": "card",
           "name": "Essence",
           "settings": {
-            "image": "shopify://shop_images/sale-essence-600x375.webp",
+            "image": "shopify://shop_images/festive-sale-600x375-essence.jpg",
             "link": "shopify://collections/essence",
             "open_new_tab": false
           }
@@ -1945,7 +1945,7 @@
           "type": "card",
           "name": "Garnier",
           "settings": {
-            "image": "shopify://shop_images/sale-garnier-600x375.webp",
+            "image": "shopify://shop_images/festive-sale-600x375-garnier.jpg",
             "link": "shopify://collections/garnier",
             "open_new_tab": false
           }
@@ -1954,7 +1954,7 @@
           "type": "card",
           "name": "Trouble Maker",
           "settings": {
-            "image": "shopify://shop_images/sale-trouble-maker-600x375.webp",
+            "image": "shopify://shop_images/festive-sale-600x375-trouble-maker.jpg",
             "link": "shopify://collections/trouble-maker",
             "open_new_tab": false
           }
@@ -1963,7 +1963,7 @@
           "type": "card",
           "name": "Rimmel London",
           "settings": {
-            "image": "shopify://shop_images/sale-rimmel-v2-600x375.webp",
+            "image": "shopify://shop_images/festive-sale-600x375-rimmel.jpg",
             "link": "shopify://collections/rimmel-london",
             "open_new_tab": false
           }
@@ -1972,7 +1972,7 @@
           "type": "card",
           "name": "EL'VAWN",
           "settings": {
-            "image": "shopify://shop_images/elvawn_6909aff3-7fd4-463a-8fbd-9f0f601aab27.jpg",
+            "image": "shopify://shop_images/festive-sale-600x375-elvawn.jpg",
             "link": "shopify://collections/elvawn",
             "open_new_tab": false
           }
@@ -1981,7 +1981,7 @@
           "type": "card",
           "name": "Bourjois",
           "settings": {
-            "image": "shopify://shop_images/sale-bourjois-v2-600x375.webp",
+            "image": "shopify://shop_images/festive-sale-600x375-bourjois.jpg",
             "link": "shopify://collections/bourjois",
             "open_new_tab": false
           }
@@ -2030,8 +2030,8 @@
         "banner_nrAdDN": {
           "type": "banner",
           "settings": {
-            "desktop_image": "shopify://shop_images/sale-korean-brand-main-banner-2746x572.webp",
-            "mobile_image": "shopify://shop_images/sale-korean-brand-main-banner-600x300.webp",
+            "desktop_image": "shopify://shop_images/festive-sale-korean-chinese-korean-brand-main-banner-2746-x-572.jpg",
+            "mobile_image": "shopify://shop_images/festive-sale-korean-chinese-korean-brand-main-banner.jpg",
             "link": "shopify://pages/korean-brand-k-beauty",
             "open_new_tab": false
           }
@@ -2387,7 +2387,7 @@
           "type": "category",
           "name": "Color WOW",
           "settings": {
-            "image": "shopify://shop_images/sale-color-wow-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-small-colorwow.jpg",
             "label": "",
             "link": "shopify://collections/color-wow",
             "card_background": "rgba(0,0,0,0)"
@@ -2397,7 +2397,7 @@
           "type": "category",
           "name": "Femina",
           "settings": {
-            "image": "shopify://shop_images/sale-femina-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-small-femina.jpg",
             "label": "",
             "link": "shopify://collections/femina",
             "card_background": "rgba(0,0,0,0)"
@@ -2407,7 +2407,7 @@
           "type": "category",
           "name": "Max Factor",
           "settings": {
-            "image": "shopify://shop_images/maxfactor_4dd80f1d-dd64-4e6b-9503-44683da15b25.jpg",
+            "image": "shopify://shop_images/festive-sale-500x500-max-factor.jpg",
             "label": "",
             "link": "shopify://collections/max-factor",
             "card_background": "rgba(0,0,0,0)"
@@ -2417,7 +2417,7 @@
           "type": "category",
           "name": "Schwarzkopf",
           "settings": {
-            "image": "shopify://shop_images/sale-schwarzkopf-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-small-schwarzkopf.jpg",
             "label": "",
             "link": "shopify://collections/schwarzkopf",
             "card_background": "rgba(0,0,0,0)"
@@ -2437,7 +2437,7 @@
           "type": "category",
           "name": "Just For Men",
           "settings": {
-            "image": "shopify://shop_images/sale-just-for-men-500x500.webp",
+            "image": "shopify://shop_images/festive-sale-500x500-small-just-for-men.jpg",
             "label": "",
             "link": "shopify://collections/just-for-men",
             "card_background": "rgba(0,0,0,0)"
@@ -2569,8 +2569,8 @@
         "banner_Kt9k6X": {
           "type": "banner",
           "settings": {
-            "desktop_image": "shopify://shop_images/sale-chinese-beauty-main-banner-2746x572.webp",
-            "mobile_image": "shopify://shop_images/sale-chinese-beauty-main-banner-600x300.webp",
+            "desktop_image": "shopify://shop_images/festive-sale-korean-chinese-chinese-beauty-main-banner-2746-x-572.jpg",
+            "mobile_image": "shopify://shop_images/festive-sale-korean-chinese-chinese-beauty-main-banner.jpg",
             "link": "shopify://collections/chinese-brands",
             "open_new_tab": false
           }
